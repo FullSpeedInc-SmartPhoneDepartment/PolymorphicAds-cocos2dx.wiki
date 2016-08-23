@@ -1,0 +1,1 @@
+### PolymorphicAds Cocos2dx SDKについて
