@@ -46,6 +46,32 @@ dependencies {
 
 ※ 依存ライブラリバージョンは、各アプリの`compileSdkVersion`に応じて変更して下さい。
 
+#### `AndroidManifest.xml`におけるパーミッション設定方法
+
+下記の`<users-permission>`を利用する広告に応じて追加してください。
+
+
+##### ■ 追加必須のパーミッション
+
+```xml
+【インターネット接続関連】
+
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+```
+
+##### ■ 任意のパーミッション
+
+```xml
+【位置情報取得】
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+
+【オーバーレイ表示（※1）】
+<uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+```
+
+※1 : オーバーレイ表示を許可しないと、**「スライドイン広告」が表示されません**。
 
 #### AppActivityに下記を追加
 
