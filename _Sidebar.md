@@ -13,6 +13,7 @@
 ##### 動画広告
 * 動画リワード広告
  * メディエーション
+* 拡大可能動画広告
 
 ##### 静止画広告
 * [バナー広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A)
