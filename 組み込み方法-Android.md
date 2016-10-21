@@ -7,6 +7,7 @@
 ダウンロードしたCCFSAdNetworkをCocos2dxプロジェクト内のClassesフォルダに追加する
 
 ----
+
 #### PolymorphicAds Android SDK導入のための`build.gradle`設定
 
 `build.gradle`の`repositories`に`maven`リポジトリを追加します。
@@ -46,6 +47,8 @@ dependencies {
 
 ※ 依存ライブラリバージョンは、各アプリの`compileSdkVersion`に応じて変更して下さい。
 
+----
+
 #### `AndroidManifest.xml`におけるパーミッション設定方法
 
 下記の`<users-permission>`を利用する広告に応じて追加してください。
@@ -72,6 +75,8 @@ dependencies {
 ```
 
 ※1 : オーバーレイ表示を許可しないと、**「スライドイン広告」が表示されません**。
+
+----
 
 #### AppActivityに下記を追加
 
