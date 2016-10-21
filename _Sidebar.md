@@ -4,7 +4,7 @@
 
 ##### 組み込み方法
 * [iOS](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E6%96%B9%E6%B3%95-iOS)
-* Android
+* [Android](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E6%96%B9%E6%B3%95-Android)
 
 ##### 共通仕様
 * 広告表示の基本
