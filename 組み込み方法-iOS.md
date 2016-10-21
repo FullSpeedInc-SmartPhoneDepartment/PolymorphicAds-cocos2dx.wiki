@@ -63,6 +63,8 @@ frameworkをドラッグ＆ドロップして追加します。
 
 ###メインウィンドウ設定
 
+ウィンドウ(UIWindow)の重ね合わせを行っているアプリにおいて、特に動画再生後などにエンドカードの表示や呼び出し元ビューでのdelegateのキャッチがうまくいかないとき、あらかじめこちらのメソッドに呼び出し元のウィンドウオブジェクトをセットおくと解決する場合があります。
+
 ```objective-c
     // AppDelegate.mmのdidFinishLaunchingWithOptionsに追記
     [FSAdOption setMainKeyWindow:window];
