@@ -6,7 +6,9 @@
 * [iOS](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E6%96%B9%E6%B3%95-iOS)
 * [Android](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E6%96%B9%E6%B3%95-Android)
 
-##### 共通仕様
+##### 共通設定
+* テストモード設定
+* ログ出力モード設定
 * 広告表示の基本
 
 ##### 動画広告
