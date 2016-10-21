@@ -45,3 +45,10 @@ dependencies {
 ```
 
 ※ 依存ライブラリバージョンは、各アプリの`compileSdkVersion`に応じて変更して下さい。
+
+
+#### AppActivityに下記を追加
+
+```java
+　　FSAdNetworkCocos2dxPlugin.getInstance().initFSAdNetwork(this);
+```
