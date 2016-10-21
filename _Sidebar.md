@@ -17,12 +17,12 @@
 
 ##### 静止画広告
 * [バナー広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A)
+* ダブルサイズバナー広告
+* ツインパネル広告
+* レクタングルバナー広告
 * インタースティシャル広告
 * スライドイン広告
 * ポップアップ広告
-* ツインパネル広告
-* ダブルサイズバナー広告
-* レクタングルバナー広告
 
 ##### その他
 * [お問い合わせ](https://www.polymorphicads.jp/contact.html)
