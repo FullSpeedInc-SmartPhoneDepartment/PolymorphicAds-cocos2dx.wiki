@@ -19,7 +19,7 @@
 * [バナー広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A)
 * [ダブルサイズバナー広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%82%B5%E3%82%A4%E3%82%BA%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A)
 * [ツインパネル広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E3%83%84%E3%82%A4%E3%83%B3%E3%83%91%E3%83%8D%E3%83%AB%E5%BA%83%E5%91%8A)
-* レクタングルバナー広告
+* [レクタングルバナー広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E3%83%AC%E3%82%AF%E3%82%BF%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A)
 * インタースティシャル広告
 * スライドイン広告
 * ポップアップ広告
