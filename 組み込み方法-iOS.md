@@ -61,15 +61,9 @@ frameworkをドラッグ＆ドロップして追加します。
 }
 ```
 
-#### AppController didFinishLaunchingWithOptions　に下記を追加
+###メインウィンドウ設定
 
 ```objective-c
-#import <FSAdNetwork/FSAdOption.h>
-
-- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {    
-~省略~
-    [window makeKeyAndVisible];
-~省略~
-    return YES;
-}
+    // AppDelegate.mmのdidFinishLaunchingWithOptionsに追記
+    [FSAdOption setMainKeyWindow:window];
 ```
