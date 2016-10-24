@@ -54,7 +54,21 @@ iOS、Androidの環境設定については、下記をご参照ください。
 * [スライドイン広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%89%E3%82%A4%E3%83%B3%E5%BA%83%E5%91%8A)
 * [ポップアップ広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E5%BA%83%E5%91%8A)
 
-##### その他
-* [お問い合わせ](https://www.polymorphicads.jp/contact.html)
-* [プライバシポリシー](http://www.fullspeed.co.jp/privacy/)
-* [オプトアウトページ](https://www.polymorphicads.jp/privacy.html)
+***
+
+##### お問い合わせ
+<a href="https://www.polymorphicads.jp/contact.html" target="_blank">お問い合わせフォーム</a>
+<pre>
+お問い合わせフォームよりご連絡ください。
+ ※お問い合わせ時には、メディア登録名、ユニットid、SDK バージョン番号を情報として頂ければ幸いです。
+</pre>
+
+****
+
+##### プライバシーポリシーについて
+<a href="http://www.fullspeed.co.jp/privacy/" target="_blank">プライバシーポリシー</a>
+
+##### オプトアウトについて
+<a href="https://www.polymorphicads.jp/privacy.html" target="_blank">オプトアウトページ</a>
+
+****
