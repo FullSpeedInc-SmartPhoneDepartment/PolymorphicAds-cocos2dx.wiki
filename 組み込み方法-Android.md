@@ -1,8 +1,8 @@
 #### PolymorphicAds Cocos2dx SDKの追加
 
-##### 以下のファイルをダウンロードします
+##### 以下のフォルダをダウンロードします
 
-* CCFSAdNetwork
+* [CCFSAdNetwork](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx)
 
 ダウンロードしたCCFSAdNetworkをCocos2dxプロジェクト内のClassesフォルダに追加する
 
