@@ -9,6 +9,7 @@
 ##### 共通設定
 * [テストモード設定](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E3%83%86%E3%82%B9%E3%83%88%E3%83%A2%E3%83%BC%E3%83%89%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
 * [ログ出力モード設定](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E3%83%AD%E3%82%B0%E5%87%BA%E5%8A%9B%E3%83%A2%E3%83%BC%E3%83%89%E8%A8%AD%E5%AE%9A)
+* [効果測定のリクエスト](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E5%8A%B9%E6%9E%9C%E6%B8%AC%E5%AE%9A%E3%81%AE%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88)
 
 ##### 動画広告
 * [動画リワード広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-cocos2dx/wiki/%E5%8B%95%E7%94%BB%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89%E5%BA%83%E5%91%8A)
